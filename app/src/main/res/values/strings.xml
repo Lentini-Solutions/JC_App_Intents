@@ -1,0 +1,20 @@
+<resources>
+    <string name="app_name">JC_MyIntents</string>
+    <string name="intent_share">\tCompartir</string>
+    <string name="intent_alarm">\tAlarma</string>
+    <string name="intent_calendar">\tCalendario</string>
+    <string name="intent_camera">\tCámara</string>
+    <string name="intent_folder">\tArchivos</string>
+    <string name="intent_settings">\tConfiguración</string>
+    <string name="intent_contacts">\tContactos</string>
+    <string name="intent_call">\tLlamadas</string>
+    <string name="intent_email">\tEmail</string>
+    <string name="intent_sms">\tMensajes de Texto</string>
+    <string name="intent_maps">\tMapas</string>
+    <string name="intent_music">\tMúsica</string>
+    <string name="intent_search">\tBuscar</string>
+    <string name="intent_web">\tInternet</string>
+    <string name="msg_not_app_relation_intent">No hay app relacionada para abrir</string>
+    <string name="title_intent_chooser">Selecciona la App:</string>
+    <string name="intent_whatsapp">\tWhatsapp</string>
+</resources>
